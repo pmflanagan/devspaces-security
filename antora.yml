@@ -1,5 +1,5 @@
 name: devspaces-security
-title: Securing Access to Red Hat OpenShift DevSpaces
+title: Securing Access to Red Hat OpenShift Dev Spaces
 version: 3
 nav:
 - modules/ROOT/nav.adoc

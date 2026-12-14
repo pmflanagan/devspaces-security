@@ -1,4 +1,4 @@
-# Securing Access to Red Hat OpenShift DevSpaces
+# Securing Access to Red Hat OpenShift Dev Spaces
 
 This course is the third in a series of 5 courses about Red Hat OpenShift Dev Spaces. This course covers how to secure access to Red Hat OpenShift Dev Spaces.
 

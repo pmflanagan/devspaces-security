@@ -1,5 +1,5 @@
 site:
-  title: Securing Access to Red Hat OpenShift DevSpaces
+  title: Securing Access to Red Hat OpenShift Dev Spaces
   start_page: devspaces-security::index.adoc
 
 content:

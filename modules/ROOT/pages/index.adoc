@@ -1,10 +1,10 @@
-= Securing Access to Red Hat OpenShift DevSpaces
+= Securing Access to Red Hat OpenShift Dev Spaces
 :navtitle: Home
 
 == Introduction
 
-Welcome to this quick course on _Securing Access to Red Hat OpenShift DevSpaces_.
-This course is the `third` in a series of `five` courses about Red Hat OpenShift DevSpaces:
+Welcome to this quick course on _Securing Access to Red Hat OpenShift Dev Spaces_.
+This course is the `third` in a series of `five` courses about Red Hat OpenShift Dev Spaces:
 
 . https://redhatquickcourses.github.io/devspaces-intro[Introduction to Red Hat OpenShift Dev Spaces^]
 . https://redhatquickcourses.github.io/devspaces-admin[Red Hat OpenShift Dev Spaces Administration^] 
